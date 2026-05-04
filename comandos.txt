@@ -1,3 +1,16 @@
 Instrução 1: git init
 Instrução 2: git config --global user.name "Leonardo Tamiosso Bitencourt"
 Instrução 3: git config --global user.email tamiossoleonardo@gmail.com
+Instrução 4: git status
+Instrução 5: git add .
+Instrução 6: git status
+Instrução 7: git remote add origin https://github.com/LeoTB16/AtividadeGit.git
+Instrução 8: git branch -M master
+Instrução 9: git commit -m "Adicionando Primeiros Arquivos"
+Instrução 10: git push -u origin master
+Instrução 11: git branch desenvolvimento
+Instrução 12: git branch revisão
+Instrução 13: git branch
+Instrução 14: git checkout desenvolvimento
+Instrução 15: git status
+Instrução 16: git add .
