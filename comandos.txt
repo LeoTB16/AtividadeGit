@@ -14,3 +14,7 @@ Instrução 13: git branch
 Instrução 14: git checkout desenvolvimento
 Instrução 15: git status
 Instrução 16: git add .
+Instrução 17: git commit -m "Alterando Arquivos"
+Instrução 18: git push -u origin desenvolvimento
+Instrução 19: git checkout revisão
+
